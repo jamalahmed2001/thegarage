@@ -33,9 +33,6 @@ export default tseslint.config(
         "error",
         { checksVoidReturn: { attributes: false } },
       ],
-      "react/no-unescaped-entities": "off",
-      "@typescript-eslint/prefer-nullish-coalescing": "warn",
-      "@typescript-eslint/no-unsafe-assignment": "warn",
     },
   },
   {
